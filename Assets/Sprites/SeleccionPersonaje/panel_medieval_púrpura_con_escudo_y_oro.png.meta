@@ -1,0 +1,274 @@
+fileFormatVersion: 2
+guid: d47d4493e9202db48b981e508c67961f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8382965805562700932
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_0"
+  - first:
+      213: 7597037037886948557
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_1"
+  - first:
+      213: 1735389189817986092
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_2"
+  - first:
+      213: -6875579387341961186
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_3"
+  - first:
+      213: -7805343890162094802
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_4"
+  - first:
+      213: 3673335413327595843
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_5"
+  - first:
+      213: -3596399627364928512
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_6"
+  - first:
+      213: -5042795551728688339
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_7"
+  - first:
+      213: 192539054015051332
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_8"
+  - first:
+      213: 3716716452633135671
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_9"
+  - first:
+      213: 50034586710600945
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_10"
+  - first:
+      213: -6880585958963724689
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_11"
+  - first:
+      213: 1315597463956021461
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_12"
+  - first:
+      213: 7238256489610647658
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_13"
+  - first:
+      213: -3250289331271121490
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_14"
+  - first:
+      213: 4405396213968792524
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_15"
+  - first:
+      213: 6217348904665188784
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_16"
+  - first:
+      213: -3785163423945924501
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_17"
+  - first:
+      213: 5069894623411840667
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_18"
+  - first:
+      213: 5564946072355742333
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_19"
+  - first:
+      213: 9211391810776369895
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_20"
+  - first:
+      213: 7912176664351828100
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_21"
+  - first:
+      213: 8512000188926199762
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_22"
+  - first:
+      213: 3024501601074397915
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_23"
+  - first:
+      213: -301602526518286987
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_24"
+  - first:
+      213: -5569854798952638838
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_25"
+  - first:
+      213: -172023740366291242
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_26"
+  - first:
+      213: 2892392692703196592
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_27"
+  - first:
+      213: 4584551171239154556
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_28"
+  - first:
+      213: -3634027000979813922
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_29"
+  - first:
+      213: -2993469523163502385
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_30"
+  - first:
+      213: 5622316141897049193
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_31"
+  - first:
+      213: -6779759857278540300
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_32"
+  - first:
+      213: 5433508456718772593
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_33"
+  - first:
+      213: 4363304858346317934
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_34"
+  - first:
+      213: -735269073926901918
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_35"
+  - first:
+      213: -5005425654803621550
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_36"
+  - first:
+      213: -3645164423385855128
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_37"
+  - first:
+      213: 2440237019833476480
+    second: "panel_medieval_p\xFArpura_con_escudo_y_oro_38"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "panel_medieval_p\xFArpura_con_escudo_y_oro_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b5033c309b9ab80800000000000000
+      internalID: -8382965805562700932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bd7d4fa435d36244ebd0cb311bd2295f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2172.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "panel_medieval_p\xFArpura_con_escudo_y_oro_0": -8382965805562700932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

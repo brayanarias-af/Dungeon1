@@ -1,37 +1,52 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Lógica del menú principal de Dungeon.
-/// Cambia los nombres de escena en el Inspector y agrégalas en File > Build Settings.
-/// </summary>
 public class MenuPrincipal : MonoBehaviour
 {
-    [Header("Nombres de escena")]
-    [SerializeField] private string escenaJuego = "Juego";
-    [SerializeField] private string escenaOpciones = "Opciones";
-    [SerializeField] private string escenaCreditos = "Creditos";
+    public GameObject panelCreditos;
 
-    public void Jugar()    => CargarEscena(escenaJuego);
-    public void Opciones() => CargarEscena(escenaOpciones);
-    public void Creditos() => CargarEscena(escenaCreditos);
+    void Start()
+    {
+        if (panelCreditos != null)
+        {
+            panelCreditos.SetActive(false);
+        }
+    }
+
+    public void Jugar()
+    {
+        SceneManager.LoadScene("SeleccionPersonaje");
+    }
+
+    public void MostrarCreditos()
+    {
+        Debug.Log("Boton de creditos presionado");
+
+        if (panelCreditos != null)
+        {
+            panelCreditos.SetActive(true);
+            Debug.Log("Panel de creditos activado");
+        }
+        else
+        {
+            Debug.LogError("Panel no asignado");
+        }
+    }
+
+    public void CerrarCreditos()
+    {
+        if (panelCreditos != null)
+        {
+            panelCreditos.SetActive(false);
+        }
+    }
 
     public void Salir()
     {
-#if UNITY_EDITOR
+        #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
-#else
+        #else
         Application.Quit();
-#endif
-    }
-
-    private void CargarEscena(string nombre)
-    {
-        if (!Application.CanStreamedLevelBeLoaded(nombre))
-        {
-            Debug.LogWarning($"La escena '{nombre}' no existe o no está en Build Settings.");
-            return;
-        }
-        SceneManager.LoadScene(nombre);
+        #endif
     }
 }
