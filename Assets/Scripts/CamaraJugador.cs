@@ -3,7 +3,10 @@ using UnityEngine;
 
 [RequireComponent(typeof(Camera))]
 public class CamaraJugador : MonoBehaviour
-{
+{   
+    [Header("Vibracion de camara")]
+    [SerializeField] private float intensidadPrueba = 0.25f;
+    [SerializeField] private float duracionPrueba = 0.30f;
     [Header("Jugador")]
     [SerializeField] private Transform jugador;
 
@@ -26,15 +29,68 @@ public class CamaraJugador : MonoBehaviour
     private Vector3 velocidad;
     private float tamanoOriginal;
 
+    private float tiempoVibracion;
+    private float duracionVibracion;
+    private float intensidadVibracion;
+    private Vector3 offsetVibracion;
+
     private void Awake()
     {
         camara = GetComponent<Camera>();
         camara.orthographic = true;
         tamanoOriginal = camara.orthographicSize;
     }
+    public void Vibrar(float intensidad, float duracion)
+    {
+        if (intensidad <= 0f || duracion <= 0f)
+            return;
+
+        intensidadVibracion = intensidad;
+        duracionVibracion = duracion;
+        tiempoVibracion = duracion;
+    }
+
+    private void AplicarVibracion()
+    {
+        if (tiempoVibracion <= 0f)
+            return;
+
+        float factor = tiempoVibracion / duracionVibracion;
+
+        Vector2 movimiento = Random.insideUnitCircle
+            * intensidadVibracion * factor;
+
+        Vector3 posicionBase = transform.position;
+
+        Vector3 posicionFinal = posicionBase +
+            new Vector3(movimiento.x, movimiento.y, 0f);
+
+        posicionFinal = AplicarLimites(posicionFinal);
+
+        transform.position = posicionFinal;
+
+        offsetVibracion = posicionFinal - posicionBase;
+
+        tiempoVibracion = Mathf.Max(
+            0f,
+            tiempoVibracion - Time.deltaTime
+        );
+    }
+
+    [ContextMenu("Probar vibracion")]
+    public void ProbarVibracion()
+    {
+        if (Application.isPlaying)
+        {
+            Vibrar(intensidadPrueba, duracionPrueba);
+        }
+    }
 
     private void LateUpdate()
     {
+        transform.position -= offsetVibracion;
+        offsetVibracion = Vector3.zero;
+
         if (jugador == null)
         {
             GameObject personaje =
@@ -45,6 +101,9 @@ public class CamaraJugador : MonoBehaviour
         }
 
         if (jugador == null)
+            return;
+
+        if (Time.timeScale == 0f)
             return;
 
         Vector3 destino = transform.position;
@@ -67,7 +126,10 @@ public class CamaraJugador : MonoBehaviour
         nuevaPosicion.z = transform.position.z;
 
         transform.position = AplicarLimites(nuevaPosicion);
+
+        AplicarVibracion();
     }
+
 
     private Vector3 AplicarLimites(Vector3 posicion)
     {

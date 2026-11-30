@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7458392804873231157}
   - component: {fileID: 5455918419603120364}
   - component: {fileID: 3484606675771273090}
+  - component: {fileID: -360664367361301765}
   m_Layer: 6
   m_Name: MagoPrefab
   m_TagString: Player
@@ -223,3 +224,19 @@ MonoBehaviour:
   alMorir:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &-360664367361301765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3898343322118532994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f18f3d9fd923d4648868e61761555ad7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EfectoDanio
+  spriteRenderer: {fileID: 0}
+  colorDanio: {r: 1, g: 0.3, b: 0.3, a: 1}
+  duracionDestello: 0.12
+  cantidadDestellos: 2

@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7356395181078486746}
   - component: {fileID: 4940347844937312193}
   - component: {fileID: 4846183882363023084}
+  - component: {fileID: -5738736019575822699}
   m_Layer: 6
   m_Name: AsesinoPrefab
   m_TagString: Player
@@ -223,3 +224,15 @@ MonoBehaviour:
   alMorir:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &-5738736019575822699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7944988390750279136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f18f3d9fd923d4648868e61761555ad7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EfectoDanio
