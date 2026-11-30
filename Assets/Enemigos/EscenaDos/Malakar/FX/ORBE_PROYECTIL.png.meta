@@ -52,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -66,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -89,10 +89,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -130,133 +130,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ORBE_PROYECTIL_0
+      name: FX_ORBE_PROYECTIL_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 10
-        width: 37
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93ba5c9c1ec340db0800000000000000
-      internalID: -4826665960183846087
+      spriteID: f5b23983ba18cd34c885a7274a0bd955
+      internalID: -205593952
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ORBE_PROYECTIL_1
+      name: FX_ORBE_PROYECTIL_1
       rect:
         serializedVersion: 2
-        x: 55
-        y: 10
-        width: 39
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7d2e178e9a2a60a40800000000000000
-      internalID: 5334129659299881687
+      spriteID: a9ebaaa3084075749a4b14454891552e
+      internalID: 1934005155
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ORBE_PROYECTIL_2
+      name: FX_ORBE_PROYECTIL_2
       rect:
         serializedVersion: 2
-        x: 102
-        y: 10
-        width: 37
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6a589f300a6d7a3e0800000000000000
-      internalID: -2042427923239434842
+      spriteID: a487905d982ad1b45b8c269ee62596f9
+      internalID: 1616115164
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ORBE_PROYECTIL_3
+      name: FX_ORBE_PROYECTIL_3
       rect:
         serializedVersion: 2
-        x: 151
-        y: 11
-        width: 37
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3808c158aa05b3a10800000000000000
-      internalID: 1890193161919955075
+      spriteID: cb1b617ff1f599b48ad1d944c0708e08
+      internalID: 1526850911
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ORBE_PROYECTIL_4
+      name: FX_ORBE_PROYECTIL_4
       rect:
         serializedVersion: 2
-        x: 198
-        y: 8
-        width: 38
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a04901ed77422e10800000000000000
-      internalID: 2171376576317964451
+      spriteID: 205fa0d5da993f04fb227087edb27b49
+      internalID: 1651649082
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ORBE_PROYECTIL_5
+      name: FX_ORBE_PROYECTIL_5
       rect:
         serializedVersion: 2
-        x: 247
-        y: 11
-        width: 37
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2f4a3778bb8e7d510800000000000000
-      internalID: 1573982486918309106
+      spriteID: 93195d98aa07f0f4d9177e0e174fe319
+      internalID: -1443563401
       vertices: []
       indices: 
       edges: []
@@ -265,7 +265,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2df385775b304fe4a8b6bbd3103fdea8
     internalID: 0
     vertices: []
     indices: 
@@ -275,12 +275,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ORBE_PROYECTIL_0: -4826665960183846087
-      ORBE_PROYECTIL_1: 5334129659299881687
-      ORBE_PROYECTIL_2: -2042427923239434842
-      ORBE_PROYECTIL_3: 1890193161919955075
-      ORBE_PROYECTIL_4: 2171376576317964451
-      ORBE_PROYECTIL_5: 1573982486918309106
+      FX_ORBE_PROYECTIL_0: -205593952
+      FX_ORBE_PROYECTIL_1: 1934005155
+      FX_ORBE_PROYECTIL_2: 1616115164
+      FX_ORBE_PROYECTIL_3: 1526850911
+      FX_ORBE_PROYECTIL_4: 1651649082
+      FX_ORBE_PROYECTIL_5: -1443563401
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

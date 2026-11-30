@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,10 +95,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -136,177 +136,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WALK_0
+      name: Malakar_WALK_0
       rect:
         serializedVersion: 2
-        x: 113
-        y: 9
-        width: 135
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d92dc841635e04710800000000000000
-      internalID: 1675591081817592477
+      spriteID: 63c2c66506aa6a64a91bebe80cd66434
+      internalID: 430821612
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_1
+      name: Malakar_WALK_1
       rect:
         serializedVersion: 2
-        x: 432
-        y: 9
-        width: 135
-        height: 102
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d7e1e32232fd4e670800000000000000
-      internalID: 8567217733156871805
+      spriteID: 7b4ad6e3eb60f2c44a75a95fc17e5ed0
+      internalID: -135666611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_2
+      name: Malakar_WALK_2
       rect:
         serializedVersion: 2
-        x: 752
-        y: 9
-        width: 134
-        height: 101
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6320c038fa95744f0800000000000000
-      internalID: -844607794755927498
+      spriteID: 3980710d80c85f248aa6dc095c3b3be8
+      internalID: -300770214
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_3
+      name: Malakar_WALK_3
       rect:
         serializedVersion: 2
-        x: 1072
-        y: 9
-        width: 132
-        height: 102
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b2b444c3d46de270800000000000000
-      internalID: 8281386150497923764
+      spriteID: eabef933d0d3b1047989a9a5c255f048
+      internalID: -503369404
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_4
+      name: Malakar_WALK_4
       rect:
         serializedVersion: 2
-        x: 1393
-        y: 9
-        width: 131
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1280
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf1d8b717740f0810800000000000000
-      internalID: 1733609291106537979
+      spriteID: 3d6af92a8d1893d4e8da31da5c4c43e7
+      internalID: -1641054196
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_5
+      name: Malakar_WALK_5
       rect:
         serializedVersion: 2
-        x: 1714
-        y: 9
-        width: 130
-        height: 102
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1600
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a5630aa7b350446a0800000000000000
-      internalID: -6466037411978660262
+      spriteID: e4590d8eaf0fa0d46b95a97ba5430f8c
+      internalID: -1697160328
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_6
+      name: Malakar_WALK_6
       rect:
         serializedVersion: 2
-        x: 2035
-        y: 9
-        width: 131
-        height: 101
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1920
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cabe829487b2bdb30800000000000000
-      internalID: 4313088863760870316
+      spriteID: 8a43e5bc3efd5104e995041fa8f78e55
+      internalID: 1685257143
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_7
+      name: Malakar_WALK_7
       rect:
         serializedVersion: 2
-        x: 2354
-        y: 9
-        width: 133
-        height: 102
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2240
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 15fb7d303c8788100800000000000000
-      internalID: 110470969849003857
+      spriteID: 2e9456ae5cd33ee45a91280e18294d3a
+      internalID: 757575967
       vertices: []
       indices: 
       edges: []
@@ -315,7 +315,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: dcf7e326ed2113142965e41bfd514a1e
     internalID: 0
     vertices: []
     indices: 
@@ -325,14 +325,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WALK_0: 1675591081817592477
-      WALK_1: 8567217733156871805
-      WALK_2: -844607794755927498
-      WALK_3: 8281386150497923764
-      WALK_4: 1733609291106537979
-      WALK_5: -6466037411978660262
-      WALK_6: 4313088863760870316
-      WALK_7: 110470969849003857
+      Malakar_WALK_0: 430821612
+      Malakar_WALK_1: -135666611
+      Malakar_WALK_2: -300770214
+      Malakar_WALK_3: -503369404
+      Malakar_WALK_4: -1641054196
+      Malakar_WALK_5: -1697160328
+      Malakar_WALK_6: 1685257143
+      Malakar_WALK_7: 757575967
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

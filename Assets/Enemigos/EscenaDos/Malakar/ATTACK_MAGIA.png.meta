@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -98,10 +98,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,199 +139,199 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ATTACK_MAGIA_0
+      name: Malakar_ATTACK_MAGIA_0
       rect:
         serializedVersion: 2
-        x: 118
-        y: 9
-        width: 113
-        height: 104
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d92468f9e1f69d80800000000000000
-      internalID: -8244136080658126381
+      spriteID: 4ccd2cd39cddd1d4ca4cb2759efa05eb
+      internalID: -1776110120
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_1
+      name: Malakar_ATTACK_MAGIA_1
       rect:
         serializedVersion: 2
-        x: 436
-        y: 9
-        width: 111
-        height: 105
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 39b2a7a5fd23ded20800000000000000
-      internalID: 3309357236064234387
+      spriteID: 93df12e94542f6d4aa503a1b3511c0f7
+      internalID: 1997576888
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_2
+      name: Malakar_ATTACK_MAGIA_2
       rect:
         serializedVersion: 2
-        x: 755
-        y: 9
-        width: 106
-        height: 106
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 10430581c28c4c1b0800000000000000
-      internalID: -5637160741848992767
+      spriteID: 457a96871107ee74395e510814c8fc2b
+      internalID: 2059605787
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_3
+      name: Malakar_ATTACK_MAGIA_3
       rect:
         serializedVersion: 2
-        x: 1075
-        y: 9
-        width: 104
-        height: 111
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e432cc9da369005d0800000000000000
-      internalID: -3098311364124597426
+      spriteID: 109d67ea5fea8a8488e46e4a38c9d4a3
+      internalID: -736729133
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_4
+      name: Malakar_ATTACK_MAGIA_4
       rect:
         serializedVersion: 2
-        x: 1393
-        y: 9
-        width: 106
-        height: 112
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1280
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 548e9e6ce53a6c730800000000000000
-      internalID: 4019079344934217797
+      spriteID: 6901acb5d6f78f54fbbdd16385e60fa6
+      internalID: 1986438928
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_5
+      name: Malakar_ATTACK_MAGIA_5
       rect:
         serializedVersion: 2
-        x: 1710
-        y: 9
-        width: 118
-        height: 99
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1600
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5671a7decb4a313d0800000000000000
-      internalID: -3237062575804246171
+      spriteID: 790dfca2a8fb8644c9a626b255354152
+      internalID: -185644888
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_6
+      name: Malakar_ATTACK_MAGIA_6
       rect:
         serializedVersion: 2
-        x: 2028
-        y: 9
-        width: 118
-        height: 97
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1920
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 38bd53ba998368180800000000000000
-      internalID: -9113534563284034685
+      spriteID: 14123bdb2a364a642a9bfabe510c8c94
+      internalID: 1199409944
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_7
+      name: Malakar_ATTACK_MAGIA_7
       rect:
         serializedVersion: 2
-        x: 2353
-        y: 9
-        width: 116
-        height: 99
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2240
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 64412c8a4f467d2c0800000000000000
-      internalID: -4406942708392651706
+      spriteID: 8ae654462f30b624db8d74560fa18c7f
+      internalID: -1744767693
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_MAGIA_8
+      name: Malakar_ATTACK_MAGIA_8
       rect:
         serializedVersion: 2
-        x: 2676
-        y: 9
-        width: 114
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2560
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf4452656c9df3b60800000000000000
-      internalID: 7728134931463095547
+      spriteID: 65fcbf3f0950a0d4483bc1ebb878c792
+      internalID: 1252463041
       vertices: []
       indices: 
       edges: []
@@ -340,7 +340,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2477520bcf616e244b9aca82b4e832e8
     internalID: 0
     vertices: []
     indices: 
@@ -350,15 +350,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ATTACK_MAGIA_0: -8244136080658126381
-      ATTACK_MAGIA_1: 3309357236064234387
-      ATTACK_MAGIA_2: -5637160741848992767
-      ATTACK_MAGIA_3: -3098311364124597426
-      ATTACK_MAGIA_4: 4019079344934217797
-      ATTACK_MAGIA_5: -3237062575804246171
-      ATTACK_MAGIA_6: -9113534563284034685
-      ATTACK_MAGIA_7: -4406942708392651706
-      ATTACK_MAGIA_8: 7728134931463095547
+      Malakar_ATTACK_MAGIA_0: -1776110120
+      Malakar_ATTACK_MAGIA_1: 1997576888
+      Malakar_ATTACK_MAGIA_2: 2059605787
+      Malakar_ATTACK_MAGIA_3: -736729133
+      Malakar_ATTACK_MAGIA_4: 1986438928
+      Malakar_ATTACK_MAGIA_5: -185644888
+      Malakar_ATTACK_MAGIA_6: 1199409944
+      Malakar_ATTACK_MAGIA_7: -1744767693
+      Malakar_ATTACK_MAGIA_8: 1252463041
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

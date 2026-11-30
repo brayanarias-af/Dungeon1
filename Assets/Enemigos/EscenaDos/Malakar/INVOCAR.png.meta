@@ -73,7 +73,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -87,7 +87,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -110,10 +110,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -151,287 +151,243 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: INVOCAR_0
+      name: Malakar_INVOCAR_0
       rect:
         serializedVersion: 2
-        x: 118
-        y: 9
-        width: 113
-        height: 104
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0e8848fe707b7da30800000000000000
-      internalID: 4240058818903705824
+      spriteID: 9379bca2b1c75c04bb1660d61fce3d28
+      internalID: 1092463944
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_1
+      name: Malakar_INVOCAR_1
       rect:
         serializedVersion: 2
-        x: 436
-        y: 9
-        width: 61
-        height: 169
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c06ec6f47818a8730800000000000000
-      internalID: 4002153637025211916
+      spriteID: 8eb9018b2ab2d2c45a0856b5b1e355d6
+      internalID: -1420344448
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_2
+      name: Malakar_INVOCAR_2
       rect:
         serializedVersion: 2
-        x: 753
-        y: 9
-        width: 62
-        height: 182
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f6a0ec364cdc21240800000000000000
-      internalID: 4761093999455767151
+      spriteID: adc8aadd799fea54396b2e4932bf0da7
+      internalID: 933835657
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_3
+      name: Malakar_INVOCAR_3
       rect:
         serializedVersion: 2
-        x: 1070
-        y: 9
-        width: 80
-        height: 97
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6f8097c13e8c6b4a0800000000000000
-      internalID: -6577849327967205130
+      spriteID: 5bb318d8b5ba2b64687fde9414246085
+      internalID: -593565099
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_4
+      name: Malakar_INVOCAR_4
       rect:
         serializedVersion: 2
-        x: 1390
-        y: 9
-        width: 79
-        height: 89
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1280
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8cfed3af8f2ae8ae0800000000000000
-      internalID: -1545118431907549240
+      spriteID: 8c48fbedfe0eec949a3b9bffd51aac4b
+      internalID: -1083068457
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_5
+      name: Malakar_INVOCAR_5
       rect:
         serializedVersion: 2
-        x: 1472
-        y: 9
-        width: 31
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1600
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9285296a37c241980800000000000000
-      internalID: -8569175315751741399
+      spriteID: d1e146ee4e1a0a34cbf5a208a2991c3a
+      internalID: -1922978261
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_6
+      name: Malakar_INVOCAR_6
       rect:
         serializedVersion: 2
-        x: 1708
-        y: 9
-        width: 140
-        height: 99
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1920
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 819f180255e8b5550800000000000000
-      internalID: 6150666212373297432
+      spriteID: 5b672cf6da6513743b574948cd84f2d9
+      internalID: -354545
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_7
+      name: Malakar_INVOCAR_7
       rect:
         serializedVersion: 2
-        x: 2027
-        y: 9
-        width: 182
-        height: 99
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2240
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4585cd7b287cae170800000000000000
-      internalID: 8208592635080497236
+      spriteID: 836ed0a904db3fc47994571f8e0038d5
+      internalID: -2045407989
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_8
+      name: Malakar_INVOCAR_8
       rect:
         serializedVersion: 2
-        x: 2348
-        y: 9
-        width: 182
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2560
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 394580a85c9546b70800000000000000
-      internalID: 8891330269295432851
+      spriteID: ce3a4394d29ed5941a017e23091ebb29
+      internalID: -226341604
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_9
+      name: Malakar_INVOCAR_9
       rect:
         serializedVersion: 2
-        x: 2672
-        y: 9
-        width: 177
-        height: 94
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2880
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8bbe14afbacd9a380800000000000000
-      internalID: -8959387352480748616
+      spriteID: 6d24bb8ce618f1a4fa2c62ee61a7094f
+      internalID: -1561658555
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: INVOCAR_10
+      name: Malakar_INVOCAR_10
       rect:
         serializedVersion: 2
-        x: 2995
-        y: 9
-        width: 153
-        height: 99
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3200
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d457108a046d8f0f0800000000000000
-      internalID: -1082880137197685427
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: INVOCAR_11
-      rect:
-        serializedVersion: 2
-        x: 3147
-        y: 10
-        width: 20
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5e0d16dd7e7a3e7d0800000000000000
-      internalID: -2890281921548267291
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: INVOCAR_12
-      rect:
-        serializedVersion: 2
-        x: 3316
-        y: 9
-        width: 112
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c10836db4d8640be0800000000000000
-      internalID: -1511968311969873892
+      spriteID: 1016145b54611bc48be5f42edee3ae75
+      internalID: 1691455933
       vertices: []
       indices: 
       edges: []
@@ -440,7 +396,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a8cf219fe309eae4997f262fd113712c
     internalID: 0
     vertices: []
     indices: 
@@ -450,19 +406,17 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      INVOCAR_0: 4240058818903705824
-      INVOCAR_1: 4002153637025211916
-      INVOCAR_10: -1082880137197685427
-      INVOCAR_11: -2890281921548267291
-      INVOCAR_12: -1511968311969873892
-      INVOCAR_2: 4761093999455767151
-      INVOCAR_3: -6577849327967205130
-      INVOCAR_4: -1545118431907549240
-      INVOCAR_5: -8569175315751741399
-      INVOCAR_6: 6150666212373297432
-      INVOCAR_7: 8208592635080497236
-      INVOCAR_8: 8891330269295432851
-      INVOCAR_9: -8959387352480748616
+      Malakar_INVOCAR_0: 1092463944
+      Malakar_INVOCAR_1: -1420344448
+      Malakar_INVOCAR_10: 1691455933
+      Malakar_INVOCAR_2: 933835657
+      Malakar_INVOCAR_3: -593565099
+      Malakar_INVOCAR_4: -1083068457
+      Malakar_INVOCAR_5: -1922978261
+      Malakar_INVOCAR_6: -354545
+      Malakar_INVOCAR_7: -2045407989
+      Malakar_INVOCAR_8: -226341604
+      Malakar_INVOCAR_9: -1561658555
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

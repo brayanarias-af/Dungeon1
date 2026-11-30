@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,10 +95,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -136,177 +136,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WALK_0
+      name: GuerreroEsqueleto_WALK_0
       rect:
         serializedVersion: 2
-        x: 44
-        y: 10
-        width: 34
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d92dc841635e04710800000000000000
-      internalID: 1675591081817592477
+      spriteID: 64e1780bab931e649a9a3ff376a641c0
+      internalID: -2065811378
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_1
+      name: GuerreroEsqueleto_WALK_1
       rect:
         serializedVersion: 2
-        x: 156
-        y: 10
-        width: 34
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 112
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d7e1e32232fd4e670800000000000000
-      internalID: 8567217733156871805
+      spriteID: 28f100a6fa794ee44b70b29902899469
+      internalID: 472949857
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_2
+      name: GuerreroEsqueleto_WALK_2
       rect:
         serializedVersion: 2
-        x: 267
-        y: 10
-        width: 36
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 224
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6320c038fa95744f0800000000000000
-      internalID: -844607794755927498
+      spriteID: a8aed7a3d6a3bb04f81a51c21fc3a584
+      internalID: -1808434867
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_3
+      name: GuerreroEsqueleto_WALK_3
       rect:
         serializedVersion: 2
-        x: 380
-        y: 10
-        width: 35
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 336
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b2b444c3d46de270800000000000000
-      internalID: 8281386150497923764
+      spriteID: fd92d235054904a4a806a2034118ef9d
+      internalID: 840041565
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_4
+      name: GuerreroEsqueleto_WALK_4
       rect:
         serializedVersion: 2
-        x: 492
-        y: 10
-        width: 36
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 448
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf1d8b717740f0810800000000000000
-      internalID: 1733609291106537979
+      spriteID: 0f8a317a142e7134f85260bbd683f098
+      internalID: -983638937
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_5
+      name: GuerreroEsqueleto_WALK_5
       rect:
         serializedVersion: 2
-        x: 605
-        y: 10
-        width: 34
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a5630aa7b350446a0800000000000000
-      internalID: -6466037411978660262
+      spriteID: d21609b896525634cbbf5c32f4d2e039
+      internalID: 531940515
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_6
+      name: GuerreroEsqueleto_WALK_6
       rect:
         serializedVersion: 2
-        x: 717
-        y: 10
-        width: 34
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 672
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cabe829487b2bdb30800000000000000
-      internalID: 4313088863760870316
+      spriteID: a2f1fd7d18af1bd4083f6d2e5582eb18
+      internalID: -753421490
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: WALK_7
+      name: GuerreroEsqueleto_WALK_7
       rect:
         serializedVersion: 2
-        x: 829
-        y: 10
-        width: 33
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 784
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 15fb7d303c8788100800000000000000
-      internalID: 110470969849003857
+      spriteID: 5770d8330320ee345be4981c0446e643
+      internalID: 1078877784
       vertices: []
       indices: 
       edges: []
@@ -315,7 +315,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: aea9670988f4b5845a44a454826c6187
     internalID: 0
     vertices: []
     indices: 
@@ -325,14 +325,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WALK_0: 1675591081817592477
-      WALK_1: 8567217733156871805
-      WALK_2: -844607794755927498
-      WALK_3: 8281386150497923764
-      WALK_4: 1733609291106537979
-      WALK_5: -6466037411978660262
-      WALK_6: 4313088863760870316
-      WALK_7: 110470969849003857
+      GuerreroEsqueleto_WALK_0: -2065811378
+      GuerreroEsqueleto_WALK_1: 472949857
+      GuerreroEsqueleto_WALK_2: -1808434867
+      GuerreroEsqueleto_WALK_3: 840041565
+      GuerreroEsqueleto_WALK_4: -983638937
+      GuerreroEsqueleto_WALK_5: 531940515
+      GuerreroEsqueleto_WALK_6: -753421490
+      GuerreroEsqueleto_WALK_7: 1078877784
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

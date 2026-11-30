@@ -67,7 +67,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -81,7 +81,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -104,10 +104,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -145,243 +145,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ATTACK_ESPADA_0
+      name: Malakar_ATTACK_ESPADA_0
       rect:
         serializedVersion: 2
-        x: 118
-        y: 9
-        width: 113
-        height: 104
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e798b7611fdea69e0800000000000000
-      internalID: -1627226695620916866
+      spriteID: 358bce7de30ad044998c2cef97fcd61e
+      internalID: -1092055419
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_1
+      name: Malakar_ATTACK_ESPADA_1
       rect:
         serializedVersion: 2
-        x: 435
-        y: 9
-        width: 77
-        height: 149
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a230f5a27167a3580800000000000000
-      internalID: -8846628676148722902
+      spriteID: 36ce540ff4261fd4ba6480623a7d959d
+      internalID: -736595580
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_2
+      name: Malakar_ATTACK_ESPADA_2
       rect:
         serializedVersion: 2
-        x: 724
-        y: 9
-        width: 93
-        height: 160
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 764a19094e91bb420800000000000000
-      internalID: 2646737675479000167
+      spriteID: 260fc3fd340d96a47825b0f598e1329e
+      internalID: -711333773
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_3
+      name: Malakar_ATTACK_ESPADA_3
       rect:
         serializedVersion: 2
-        x: 1034
-        y: 9
-        width: 105
-        height: 154
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 095b14a2847bb3a40800000000000000
-      internalID: 5349070503007073680
+      spriteID: 1e2c8236356f1ce42b8f955f610cff9b
+      internalID: -1722456814
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_4
+      name: Malakar_ATTACK_ESPADA_4
       rect:
         serializedVersion: 2
-        x: 1388
-        y: 9
-        width: 103
-        height: 169
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1280
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e144afeb5cd7fed0800000000000000
-      internalID: -2380191590621363737
+      spriteID: d1cf24bac56975d40adeef48b63f6dbc
+      internalID: 1299484582
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_5
+      name: Malakar_ATTACK_ESPADA_5
       rect:
         serializedVersion: 2
-        x: 1705
-        y: 9
-        width: 168
-        height: 136
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1600
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 95a8fad99550dc650800000000000000
-      internalID: 6254661339943242329
+      spriteID: a9d380ba8c30fc5449b29f65b93ead32
+      internalID: -2085364331
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_6
+      name: Malakar_ATTACK_ESPADA_6
       rect:
         serializedVersion: 2
-        x: 2028
-        y: 9
-        width: 159
-        height: 107
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1920
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 91356eb2459764ea0800000000000000
-      internalID: -5888886060319616231
+      spriteID: 905221dcb88f008468ed277b15227d26
+      internalID: 1884597297
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_7
+      name: Malakar_ATTACK_ESPADA_7
       rect:
         serializedVersion: 2
-        x: 2352
-        y: 9
-        width: 128
-        height: 89
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2240
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe5ac80af894532d0800000000000000
-      internalID: -3299650270756297233
+      spriteID: 714a9510a5391b44caa39f01dc531bde
+      internalID: -278788976
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_8
+      name: Malakar_ATTACK_ESPADA_8
       rect:
         serializedVersion: 2
-        x: 2484
-        y: 9
-        width: 20
-        height: 80
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2560
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb9060840a18f0960800000000000000
-      internalID: 7570412024036198847
+      spriteID: 10d2054b35022294b870af45ce78dda0
+      internalID: -1403694843
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_ESPADA_9
+      name: Malakar_ATTACK_ESPADA_9
       rect:
         serializedVersion: 2
-        x: 2675
-        y: 9
-        width: 117
-        height: 98
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2880
+        y: 0
+        width: 320
+        height: 192
+      alignment: 9
+      pivot: {x: 0.46875, y: 0.057291668}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b83e9665679cb610800000000000000
-      internalID: 1638350826225154228
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ATTACK_ESPADA_10
-      rect:
-        serializedVersion: 2
-        x: 2996
-        y: 9
-        width: 115
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 37db8351e5a20aeb0800000000000000
-      internalID: -4710718626658206349
+      spriteID: ef10e0590aa3be146863b3c25fd8049f
+      internalID: 1535549341
       vertices: []
       indices: 
       edges: []
@@ -390,7 +368,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 07c4f67b296fc4f4093de65d54eccf22
     internalID: 0
     vertices: []
     indices: 
@@ -400,17 +378,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ATTACK_ESPADA_0: -1627226695620916866
-      ATTACK_ESPADA_1: -8846628676148722902
-      ATTACK_ESPADA_10: -4710718626658206349
-      ATTACK_ESPADA_2: 2646737675479000167
-      ATTACK_ESPADA_3: 5349070503007073680
-      ATTACK_ESPADA_4: -2380191590621363737
-      ATTACK_ESPADA_5: 6254661339943242329
-      ATTACK_ESPADA_6: -5888886060319616231
-      ATTACK_ESPADA_7: -3299650270756297233
-      ATTACK_ESPADA_8: 7570412024036198847
-      ATTACK_ESPADA_9: 1638350826225154228
+      Malakar_ATTACK_ESPADA_0: -1092055419
+      Malakar_ATTACK_ESPADA_1: -736595580
+      Malakar_ATTACK_ESPADA_2: -711333773
+      Malakar_ATTACK_ESPADA_3: -1722456814
+      Malakar_ATTACK_ESPADA_4: 1299484582
+      Malakar_ATTACK_ESPADA_5: -2085364331
+      Malakar_ATTACK_ESPADA_6: 1884597297
+      Malakar_ATTACK_ESPADA_7: -278788976
+      Malakar_ATTACK_ESPADA_8: -1403694843
+      Malakar_ATTACK_ESPADA_9: 1535549341
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

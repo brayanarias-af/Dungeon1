@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -98,10 +98,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,199 +139,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SPAWN_0
+      name: GuerreroEsqueleto_SPAWN_0
       rect:
         serializedVersion: 2
-        x: 48
-        y: 9
-        width: 133
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ae601a662479da100800000000000000
-      internalID: 120919076454336234
+      spriteID: d493c6399e2d8904a903aafc64f8ecfe
+      internalID: -2095019244
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_1
+      name: GuerreroEsqueleto_SPAWN_1
       rect:
         serializedVersion: 2
-        x: 263
-        y: 8
-        width: 33
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 112
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6638faeb7180eeb70800000000000000
-      internalID: 8930084009198715750
+      spriteID: a48d3e7e78b983143a3a74329f2585bf
+      internalID: -125839165
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_2
+      name: GuerreroEsqueleto_SPAWN_2
       rect:
         serializedVersion: 2
-        x: 375
-        y: 8
-        width: 33
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 224
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c24f14bba0641f5e0800000000000000
-      internalID: -1877642557731507156
+      spriteID: eeed6f4c8dc3d3947bbad26dd46ff4f4
+      internalID: -1182320128
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_3
+      name: GuerreroEsqueleto_SPAWN_3
       rect:
         serializedVersion: 2
-        x: 487
-        y: 8
-        width: 33
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 336
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc3fef1b6813fa950800000000000000
-      internalID: 6462438444881605581
+      spriteID: c0a80fd2d12cb234280553e59db80b1b
+      internalID: 682545178
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_4
+      name: GuerreroEsqueleto_SPAWN_4
       rect:
         serializedVersion: 2
-        x: 599
-        y: 8
-        width: 40
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 448
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ee490a9083c762c0800000000000000
-      internalID: -4438363950642802968
+      spriteID: 2a7a8e2a457453c43bf6ccbeff9e4688
+      internalID: 700713118
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_5
+      name: GuerreroEsqueleto_SPAWN_5
       rect:
         serializedVersion: 2
-        x: 712
-        y: 8
-        width: 39
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 58814959902a5cc10800000000000000
-      internalID: 2073241365521897605
+      spriteID: 929cf882a62d25341a6860aa56a6ae51
+      internalID: -1534274865
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_6
+      name: GuerreroEsqueleto_SPAWN_6
       rect:
         serializedVersion: 2
-        x: 826
-        y: 9
-        width: 38
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 672
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bca7b01019e4c1920800000000000000
-      internalID: 2962329039597697739
+      spriteID: fd1c1a290546e8e43b04575064051e1c
+      internalID: -863217982
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_7
+      name: GuerreroEsqueleto_SPAWN_7
       rect:
         serializedVersion: 2
-        x: 940
-        y: 10
-        width: 33
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 784
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 52f67dd34580cd3f0800000000000000
-      internalID: -874815069708914907
+      spriteID: 7633e8d44783691489510cec9ecc26ce
+      internalID: 1048454838
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SPAWN_8
+      name: GuerreroEsqueleto_SPAWN_8
       rect:
         serializedVersion: 2
-        x: 1052
-        y: 10
-        width: 33
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 896
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cd930b626789c2a70800000000000000
-      internalID: 8803579004825123292
+      spriteID: 752b90ab81b62754394492b079fe0eac
+      internalID: 286633955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GuerreroEsqueleto_SPAWN_9
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d98c0d56d33ef1e4382b06fcceb7bf21
+      internalID: -769167897
       vertices: []
       indices: 
       edges: []
@@ -340,7 +362,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5950277919af34240aa096f16fe463b1
     internalID: 0
     vertices: []
     indices: 
@@ -350,15 +372,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      SPAWN_0: 120919076454336234
-      SPAWN_1: 8930084009198715750
-      SPAWN_2: -1877642557731507156
-      SPAWN_3: 6462438444881605581
-      SPAWN_4: -4438363950642802968
-      SPAWN_5: 2073241365521897605
-      SPAWN_6: 2962329039597697739
-      SPAWN_7: -874815069708914907
-      SPAWN_8: 8803579004825123292
+      GuerreroEsqueleto_SPAWN_0: -2095019244
+      GuerreroEsqueleto_SPAWN_1: -125839165
+      GuerreroEsqueleto_SPAWN_2: -1182320128
+      GuerreroEsqueleto_SPAWN_3: 682545178
+      GuerreroEsqueleto_SPAWN_4: 700713118
+      GuerreroEsqueleto_SPAWN_5: -1534274865
+      GuerreroEsqueleto_SPAWN_6: -863217982
+      GuerreroEsqueleto_SPAWN_7: 1048454838
+      GuerreroEsqueleto_SPAWN_8: 286633955
+      GuerreroEsqueleto_SPAWN_9: -769167897
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,10 +95,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -136,177 +136,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ATTACK_0
+      name: GuerreroEsqueleto_ATTACK_0
       rect:
         serializedVersion: 2
-        x: 44
-        y: 10
-        width: 33
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3d44eeddde7f7cf0800000000000000
-      internalID: -252343562717082310
+      spriteID: 4c3fa7f53ea846042ac4d8d28adfbc02
+      internalID: -570058403
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_1
+      name: GuerreroEsqueleto_ATTACK_1
       rect:
         serializedVersion: 2
-        x: 155
-        y: 10
-        width: 21
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 112
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cd50b3f69b3b21df0800000000000000
-      internalID: -210908623516531236
+      spriteID: e39f3cab4e99d6744a61ae7dda8c53b4
+      internalID: 309014987
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_2
+      name: GuerreroEsqueleto_ATTACK_2
       rect:
         serializedVersion: 2
-        x: 262
-        y: 10
-        width: 27
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 224
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e29d286508f6ad5e0800000000000000
-      internalID: -1884070897103218386
+      spriteID: c54badbabb3873d41904ec65152f47d7
+      internalID: -1703556189
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_3
+      name: GuerreroEsqueleto_ATTACK_3
       rect:
         serializedVersion: 2
-        x: 380
-        y: 10
-        width: 31
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 336
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 488b0e664f013c4b0800000000000000
-      internalID: -5421470884539877244
+      spriteID: eb6a7f90e48b3e5419e278db3287d965
+      internalID: 1419397926
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_4
+      name: GuerreroEsqueleto_ATTACK_4
       rect:
         serializedVersion: 2
-        x: 493
-        y: 10
-        width: 40
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 448
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6c7b16cd1e2c827f0800000000000000
-      internalID: -637045071952103482
+      spriteID: 03b44ef54ff82314d98fc0be58517d1e
+      internalID: 394476560
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_5
+      name: GuerreroEsqueleto_ATTACK_5
       rect:
         serializedVersion: 2
-        x: 606
-        y: 10
-        width: 38
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe9a480fbc9e3ed80800000000000000
-      internalID: -8222471432525534737
+      spriteID: b93bbce28f9b7e941bd15a63551282fb
+      internalID: -21986665
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_6
+      name: GuerreroEsqueleto_ATTACK_6
       rect:
         serializedVersion: 2
-        x: 718
-        y: 10
-        width: 32
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 672
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5b1a679887e95c9b0800000000000000
-      internalID: -5060464365741366859
+      spriteID: ee599bb9b3a5c1a4aa8b1884852fec84
+      internalID: 1436100831
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ATTACK_7
+      name: GuerreroEsqueleto_ATTACK_7
       rect:
         serializedVersion: 2
-        x: 829
-        y: 10
-        width: 32
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 784
+        y: 0
+        width: 112
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48214287, y: 0.125}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eb34f7246b42ae520800000000000000
-      internalID: 2732036489171911614
+      spriteID: 906b4b82c3f62d146a71a60406d31255
+      internalID: -1486900201
       vertices: []
       indices: 
       edges: []
@@ -315,7 +315,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 86268e721cfeadb49a33a04b532d0792
     internalID: 0
     vertices: []
     indices: 
@@ -325,14 +325,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ATTACK_0: -252343562717082310
-      ATTACK_1: -210908623516531236
-      ATTACK_2: -1884070897103218386
-      ATTACK_3: -5421470884539877244
-      ATTACK_4: -637045071952103482
-      ATTACK_5: -8222471432525534737
-      ATTACK_6: -5060464365741366859
-      ATTACK_7: 2732036489171911614
+      GuerreroEsqueleto_ATTACK_0: -570058403
+      GuerreroEsqueleto_ATTACK_1: 309014987
+      GuerreroEsqueleto_ATTACK_2: -1703556189
+      GuerreroEsqueleto_ATTACK_3: 1419397926
+      GuerreroEsqueleto_ATTACK_4: 394476560
+      GuerreroEsqueleto_ATTACK_5: -21986665
+      GuerreroEsqueleto_ATTACK_6: 1436100831
+      GuerreroEsqueleto_ATTACK_7: -1486900201
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

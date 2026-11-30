@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -78,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -101,10 +101,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -142,221 +142,155 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ORBE_IMPACTO_0
+      name: FX_ORBE_IMPACTO_0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 16
-        width: 27
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6812a412e3eb26590800000000000000
-      internalID: -7682368840284888698
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_1
-      rect:
-        serializedVersion: 2
-        x: 79
-        y: 12
-        width: 35
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ddd3263eb0cbab250800000000000000
-      internalID: 5961283816023801309
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_2
-      rect:
-        serializedVersion: 2
-        x: 143
-        y: 14
-        width: 35
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4df2a4346682fc8a0800000000000000
-      internalID: -6282758535477841964
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_3
-      rect:
-        serializedVersion: 2
-        x: 203
-        y: 10
-        width: 43
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a5660cdb375641ea0800000000000000
-      internalID: -5902981663796730278
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_4
-      rect:
-        serializedVersion: 2
-        x: 264
-        y: 7
-        width: 49
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2ae871bcf2233c00800000000000000
-      internalID: 879084820971973164
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_5
-      rect:
-        serializedVersion: 2
-        x: 324
-        y: 16
-        width: 8
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 23f4142d0c26d0570800000000000000
-      internalID: 8434506257435545394
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_6
-      rect:
-        serializedVersion: 2
-        x: 330
-        y: 36
-        width: 45
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b9dfb356fc51d0340800000000000000
-      internalID: 4831541955739254171
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_7
-      rect:
-        serializedVersion: 2
-        x: 370
-        y: 16
-        width: 11
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a6db27644a7fca950800000000000000
-      internalID: 6461811850298441066
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ORBE_IMPACTO_8
-      rect:
-        serializedVersion: 2
-        x: 385
+        x: 0
         y: 0
-        width: 63
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9b3288f3245523580800000000000000
-      internalID: -8848916574807514183
+      spriteID: f9fca3ac599b67d4886988e53bfec21c
+      internalID: -1854150211
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ORBE_IMPACTO_9
+      name: FX_ORBE_IMPACTO_1
       rect:
         serializedVersion: 2
-        x: 330
-        y: 3
-        width: 45
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 50eaa71ef719bf020800000000000000
-      internalID: 2376653206797856261
+      spriteID: 88b5f332e7ce29e42acd0a244710aa87
+      internalID: -364644488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ORBE_IMPACTO_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 365967944289bba49bc7c163ca4f8a77
+      internalID: -1136361014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ORBE_IMPACTO_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b34b4b25d46c6944bf4cc18fb7364e7
+      internalID: -860536246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ORBE_IMPACTO_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2798c7ab7cddf3140bd2ebab7f2847b5
+      internalID: 89422002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ORBE_IMPACTO_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c7293255823d546af20b98fb952efe
+      internalID: -1267246360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_ORBE_IMPACTO_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7568cb19ec23e134791d97448a6b4ed8
+      internalID: -255062570
       vertices: []
       indices: 
       edges: []
@@ -365,7 +299,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5d827e56deff06644aad9f59dc34c90d
     internalID: 0
     vertices: []
     indices: 
@@ -375,16 +309,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ORBE_IMPACTO_0: -7682368840284888698
-      ORBE_IMPACTO_1: 5961283816023801309
-      ORBE_IMPACTO_2: -6282758535477841964
-      ORBE_IMPACTO_3: -5902981663796730278
-      ORBE_IMPACTO_4: 879084820971973164
-      ORBE_IMPACTO_5: 8434506257435545394
-      ORBE_IMPACTO_6: 4831541955739254171
-      ORBE_IMPACTO_7: 6461811850298441066
-      ORBE_IMPACTO_8: -8848916574807514183
-      ORBE_IMPACTO_9: 2376653206797856261
+      FX_ORBE_IMPACTO_0: -1854150211
+      FX_ORBE_IMPACTO_1: -364644488
+      FX_ORBE_IMPACTO_2: -1136361014
+      FX_ORBE_IMPACTO_3: -860536246
+      FX_ORBE_IMPACTO_4: 89422002
+      FX_ORBE_IMPACTO_5: -1267246360
+      FX_ORBE_IMPACTO_6: -255062570
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
