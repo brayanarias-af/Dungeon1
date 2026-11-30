@@ -53,8 +53,29 @@ AnimationClip:
     m_Center: {x: 0, y: 0, z: 0}
     m_Extent: {x: 0, y: 0, z: 0}
   m_ClipBindingConstant:
-    genericBindings: []
-    pptrCurveMapping: []
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
+    pptrCurveMapping:
+    - {fileID: -2095019244, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: -125839165, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: -1182320128, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: 682545178, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: 700713118, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: -1534274865, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: -863217982, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: 1048454838, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: 286633955, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: -769167897, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
+    - {fileID: -769167897, guid: 6ce0d1422e29670479357985e5741a48, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
@@ -79,4 +100,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.022
+    functionName: ReproducirAudioDungeon
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: 81288a2291833c549832b190ccc866b6, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

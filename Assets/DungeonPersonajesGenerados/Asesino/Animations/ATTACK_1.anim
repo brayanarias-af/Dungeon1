@@ -95,6 +95,13 @@ AnimationClip:
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
   m_Events:
+  - time: 0.14285715
+    functionName: ReproducirAudioDungeon
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: 46de3b63e325c1a49a31febd44f6adc3, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
   - time: 0.21428572
     functionName: ImpactoJugador
     data: 
