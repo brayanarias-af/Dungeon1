@@ -204,6 +204,9 @@ public class DungeonJugador : MonoBehaviour, IMalakarDanable
         bool protegido=bloqueo && suelo && accion==Accion.Libre;
         int real=protegido?Mathf.Max(1,Mathf.RoundToInt(cantidad*(1-reduccionBloqueo))):cantidad;
         siguienteDanio=Time.time+invulnerabilidad; VidaActual=Mathf.Max(0,VidaActual-real);
+        GetComponent<EfectoDanio>()?.ActivarEfecto();
+        Camera.main?.GetComponent<CamaraJugador>()
+            ?.Vibrar(0.15f, 0.20f);
         ActualizarVida(); ataqueBuffer=-1; saltoHasta=-999f;
         if(VidaActual==0)
         {
